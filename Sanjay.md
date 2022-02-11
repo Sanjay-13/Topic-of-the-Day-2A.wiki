@@ -1,3 +1,7 @@
+# Friday, Feb 11,2022
+
+I added the Auth0 authentication and authorization to my application which is deployed in Heroku.
+
 # Thursday, Feb 10, 2022
  
 I updated the Home and Project Description Wiki pages.
