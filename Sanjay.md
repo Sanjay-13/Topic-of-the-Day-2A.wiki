@@ -1,19 +1,19 @@
-#Monday - February 28,2022:
+# Monday - February 28,2022:
 I have worked on changing the login and register view and also worked on testing.
 
-#Saturday - February 26,2022:
+# Saturday - February 26,2022:
 I have worked on Adding JWT tokens and Error validations for login components.
 
-#Friday - February 25,2022:
+# Friday - February 25,2022:
 I have worked on creating login services and fixed some errors in the login component.
 
-#Tuesday - February 22,2022:
+# Tuesday - February 22,2022:
 I have worked on the backend by developing security and services.
 
-#Friday - February 18,2022:
+# Friday - February 18,2022:
 I have implemented google actions and created pipelines in Heroku.
 
-#Wednesday - February 16,2022:
+# Wednesday - February 16,2022:
 I have worked on creating content components as a part of developing the home page and added some stylings to it.
 
 # Saturday - February 12,2022:
