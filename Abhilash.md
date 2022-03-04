@@ -14,11 +14,11 @@ I created the custom footer which holds the links to project proposal and will a
 
 I created the personal new page with my name which keeps the progress of my work. 
 
-Wednesday - January 19, 2022:
+# Wednesday - January 19, 2022:
 
 Created my wiki page and discussed some of the issues and created milestones. 
 
-Friday - January 14, 2022:
+# Friday - January 14, 2022:
 
 Discussed about the key features of our project and worked on different technologies.
 
