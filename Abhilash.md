@@ -2,7 +2,7 @@
 
 Working on GitHub authentication on login and register page.
 
-# Friday - Feb 21, 2022
+# Monday- Feb 21, 2022
 
 We're gathering information and attempting to figure out how to integrate our software with GitHub.
 
@@ -14,7 +14,7 @@ We are working on the swaggers page.
 
 Created group organization page.
 
-# Thursday - February 1, 2022
+# Tuesday - February 1, 2022
 
 I have created components for home page.
 
