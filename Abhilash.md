@@ -1,3 +1,35 @@
+# Wednesday- March 30, 2022
+
+Working on Implementing Swagger.
+
+# Monday- March 28, 2022
+
+Working on authentication and connecting our application to GitHub.
+
+# Monday- March 21, 2022
+
+Adding necessary links to the footer.
+
+# Friday- March 18, 2022
+
+Worked on Updating Important Links in Proposal Repo.
+
+# Monday- March 14, 2022
+
+Updating the main repo with all the necessary links for GitHub actions. 
+
+# Wednesday- March 9, 2022
+
+Worked on solving the issues in the code.
+
+# Friday- March 4,2022
+
+I have worked on changing the login and register view and also worked on testing.
+
+# Tuesday - March 1, 2022
+
+Working on GitHub connection for the login pages.
+
 # Friday - Feb 25, 2022
 
 Working on GitHub authentication on login and register page.
