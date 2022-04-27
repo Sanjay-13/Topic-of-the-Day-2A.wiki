@@ -1,16 +1,23 @@
-# Friday, April 1, 2022,: Finally, we released the final version of our application, along with a tag and version number 2.0.
+# Friday, April 1, 2022,:
+ Finally, we released the final version of our application, along with a tag and version number 2.0.
 
-# Wednesday, March 31, 2022,: The readme has been updated with new information regarding the deployment.
+# Wednesday, March 31, 2022: 
+The readme has been updated with new information regarding the deployment.
 
-# Wednesday, March 30, 2022,: We checked the application for any adjustments or needs that needed to be made, and we fixed grammatical errors.
+# Wednesday, March 30, 2022: 
+We checked the application for any adjustments or needs that needed to be made, and we fixed grammatical errors.
 
-# Saturday, March 26, 2022,: The code coverage has been increased. unit-testing for methods has been added
+# Saturday, March 26, 2022: 
+The code coverage has been increased. unit-testing for methods has been added
 
-# Friday, March 25, 2022,: We started unit testing our code, and you can see the results in the repository.
+# Friday, March 25, 2022: 
+We started unit testing our code, and you can see the results in the repository.
 
-# Monday, March 21, 2022,: I've updated all of the links and information about GitHub authentication, as well as all of the topic photos to make them seem nicer.
+# Monday, March 21, 2022: 
+I've updated all of the links and information about GitHub authentication, as well as all of the topic photos to make them seem nicer.
 
-# Tuesday, March 1, 2022,: I assisted my teammate with adding our application readme, which included instructions on how to launch, install, deploy, test and links have been added to the footer.
+# Tuesday, March 1, 2022: 
+I assisted my teammate with adding our application readme, which included instructions on how to launch, install, deploy, test and links have been added to the footer.
 
 # Monday - February 28,2022:
 I have worked on changing the login and register view and also worked on testing.
